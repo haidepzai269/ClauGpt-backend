@@ -1,0 +1,6 @@
+main
+vendor
+bin
+obj
+.env
+.DS_Store

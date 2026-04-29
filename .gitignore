@@ -1,0 +1,20 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+main.exe
+tmp_server
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool, specifically 'go test -coverprofile'
+*.out
+
+# Project specific
+debug_search.log
+payload.json
+.env
+scratch/
